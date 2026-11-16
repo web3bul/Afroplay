@@ -15,6 +15,51 @@ export interface Episode {
 }
 
 export const episodes: Episode[] = [
+  // -- EP 46 -- aired 2026-11-13 --
+  {
+    id: 46,
+    aired: "2026-11-13",
+    videoId: "1QKO1LlI0-E",
+    title: "He Spent 9 Months Teaching AI to Read the Market | Onchain Africa",
+    guest: "Ola",
+    guestHandle: "@thegreatola",
+    guestImage: "https://pbs.twimg.com/profile_images/2111135417466527744/b_uTlIiw_400x400.jpg",
+    project: "Vano",
+    projectHandle: "",
+    duration: "14:09",
+    tags: ["Trading", "AI", "Web3"],
+    youtubeUrl: "https://www.youtube.com/watch?v=1QKO1LlI0-E",
+  },
+  // -- EP 45 -- aired 2026-11-12 --
+  {
+    id: 45,
+    aired: "2026-11-12",
+    videoId: "zjcMD5vAaW8",
+    title: "What African Builders Get Wrong About Launching a Token | @emmonuoha ( @oarcoin )",
+    guest: "Emmanuel Onuoha",
+    guestHandle: "@emmonuoha",
+    guestImage: "https://pbs.twimg.com/profile_images/2099493180005609472/mKL4ugzk_400x400.jpg",
+    project: "Oarcoin",
+    projectHandle: "@oarcoin",
+    duration: "1:02:11",
+    tags: ["Web3", "Crypto"],
+    youtubeUrl: "https://www.youtube.com/watch?v=zjcMD5vAaW8",
+  },
+  // -- EP 44 -- aired 2026-11-10 --
+  {
+    id: 44,
+    aired: "2026-11-10",
+    videoId: "siuS5jwAVnU",
+    title: "The Infrastructure Behind the Apps You Pay With | @Qadi_io",
+    guest: "Michubu",
+    guestHandle: "@michubu001",
+    guestImage: "https://pbs.twimg.com/profile_images/2109548933345157120/6PkjxSru_400x400.jpg",
+    project: "Qadi",
+    projectHandle: "@Qadi_io",
+    duration: "51:21",
+    tags: ["Payments", "Fintech", "Infrastructure"],
+    youtubeUrl: "https://www.youtube.com/watch?v=siuS5jwAVnU",
+  },
   // -- EP 43 -- aired 2026-11-05 --
   {
     id: 43,
