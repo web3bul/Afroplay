@@ -15,6 +15,36 @@ export interface Episode {
 }
 
 export const episodes: Episode[] = [
+  // -- EP 48 -- aired 2026-11-18 --
+  {
+    id: 48,
+    aired: "2026-11-18",
+    videoId: "5wRoAQgIxog",
+    title: "Your money global, your spend local: building on Base || @iamoffchain ( @LooprailHQ )",
+    guest: "Joshua Adepoju",
+    guestHandle: "@iamoffchain",
+    guestImage: "https://pbs.twimg.com/profile_images/2116830666566311936/yqQsJNUk_400x400.jpg",
+    project: "Looprail",
+    projectHandle: "@LooprailHQ",
+    duration: "1:00:57",
+    tags: ["Payments", "Stablecoins", "Fintech"],
+    youtubeUrl: "https://www.youtube.com/watch?v=5wRoAQgIxog",
+  },
+  // -- EP 47 -- aired 2026-11-17 --
+  {
+    id: 47,
+    aired: "2026-11-17",
+    videoId: "MF2C_g2xDpE",
+    title: "Crypto-Fiat Infrastructure for 100+ Countries || @skyzer4ever ( @unigox_global )",
+    guest: "Artur Schaback",
+    guestHandle: "@skyzer4ever",
+    guestImage: "https://pbs.twimg.com/profile_images/1364230532196937735/MuNcUnI8_400x400.jpg",
+    project: "Unigox",
+    projectHandle: "@unigox_global",
+    duration: "1:02:49",
+    tags: ["Payments", "Infrastructure", "Fintech"],
+    youtubeUrl: "https://www.youtube.com/watch?v=MF2C_g2xDpE",
+  },
   // -- EP 46 -- aired 2026-11-13 --
   {
     id: 46,
