@@ -15,6 +15,21 @@ export interface Episode {
 }
 
 export const episodes: Episode[] = [
+  // -- EP 49 -- aired 2026-12-01 --
+  {
+    id: 49,
+    aired: "2026-12-01",
+    videoId: "3jjIGDrkbmc",
+    title: "Onchain Africa: Inside @sivan_Tech, Chat-First Payments for Freelancers",
+    guest: "Micheal",
+    guestHandle: "@Samswitchy",
+    guestImage: "https://pbs.twimg.com/profile_images/1947581807995817984/5KsU0dxc_400x400.jpg",
+    project: "Sivan",
+    projectHandle: "@sivan_Tech",
+    duration: "59:57",
+    tags: ["Payments", "Fintech", "Stablecoins"],
+    youtubeUrl: "https://www.youtube.com/watch?v=3jjIGDrkbmc",
+  },
   // -- EP 48 -- aired 2026-11-18 --
   {
     id: 48,
