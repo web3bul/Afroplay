@@ -218,28 +218,6 @@ const uniqueGuests = airedEpisodes
     []
   );
 
-const guestXUrls: Record<string, string> = {
-  '@kagondu_yvonne': 'https://x.com/kagondu_yvonne',
-  '@airbillspay':    'https://x.com/airbillspay',
-  '@findy_dev':      'https://x.com/findy_dev',
-  '@0xchef__':       'https://x.com/0xchef__',
-  '@_mtchy_':        'https://x.com/_mtchy_',
-  '@israel_igboze':  'https://x.com/israel_igboze',
-  '@mrboqer':        'https://x.com/mrboqer',
-  '@W1nszn':         'https://x.com/W1nszn',
-  '@prosper_ayere':  'https://x.com/prosper_ayere',
-  '@blockchain_Josh':'https://x.com/blockchain_Josh',
-  '@Tobi_Builder':   'https://x.com/Tobi_Builder',
-  '@AtoyebiOlawale4':'https://x.com/AtoyebiOlawale4',
-  '@SarahWahinya':   'https://x.com/SarahWahinya',
-  '@monipay_xyz':    'https://x.com/monipay_xyz',
-  '@headlineodds':   'https://x.com/headlineodds',
-  '@Payfrica':       'https://x.com/Payfrica',
-  '@sol_pollinet':   'https://x.com/sol_pollinet',
-  '@Clapmihq':       'https://x.com/Clapmihq',
-  '@giddycodes':     'https://x.com/giddycodes',
-};
-
 const DEFAULT_VISIBLE = 8;
 const GUESTS_COLLAPSED = 12; // 2 rows on desktop (6 cols) before the Past Guests grid expands
 
@@ -883,7 +861,7 @@ const MediaPage: React.FC = () => {
 
           <div ref={guestsRef} className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-6 max-w-4xl mx-auto mb-10">
             {(showAllGuests ? uniqueGuests : uniqueGuests.slice(0, GUESTS_COLLAPSED)).map((g, i) => {
-              const xUrl = guestXUrls[g.handle];
+              const xUrl = `https://x.com/${g.handle.replace(/^@/, '')}`;
               const content = (
                 <>
                   <GuestAvatar name={g.name} image={g.image} showGrayscale />
@@ -901,14 +879,10 @@ const MediaPage: React.FC = () => {
               };
               const sharedClass = 'flex flex-col items-center gap-2 group';
 
-              return xUrl ? (
+              return (
                 <a key={g.handle} href={xUrl} target="_blank" rel="noopener noreferrer" className={sharedClass} style={sharedStyle}>
                   {content}
                 </a>
-              ) : (
-                <div key={g.handle} className={sharedClass} style={sharedStyle}>
-                  {content}
-                </div>
               );
             })}
           </div>
